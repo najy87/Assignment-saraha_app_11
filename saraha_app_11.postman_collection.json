@@ -1,0 +1,383 @@
+{
+  "info": {
+    "_postman_id": "afe02121-2ba7-4404-b803-61a590dff5c9",
+    "name": "saraha_app_10",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "43093003"
+  },
+  "item": [
+    {
+      "name": "user",
+      "item": [
+        {
+          "name": "get profile",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OWMyNzM5MjdkY2U1NTZmYzcxMDg1NzMiLCJyb2xlIjowLCJqdGkiOiIxNWUxOTVkMDVjMDY4NDI1ZTBjYSIsImlhdCI6MTc3NDM1MTcyMCwiZXhwIjoxNzc0MzYzNzIwfQ.gXVb_5Piaouvr7HtG5fnsZR354AGV-ggYZlVjrs5h_c",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "localhost:3000/user",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "user"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "upload profile picture",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OWI1NjBhNWI1YWEzMGUyZDc4NTg1YTAiLCJyb2xlIjowLCJpYXQiOjE3NzM0OTQ0NDQsImV4cCI6MTc3MzUwNjQ0NH0.11bGP_MpAdw3kaWdssRMuYNH4bhf22AcCHp1D4NK_ys",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "pp",
+                  "type": "file",
+                  "uuid": "3450d770-7695-4d03-aa1b-553cd18e5346",
+                  "src": "/Users/nagy_00/Desktop/IMG_8240.jpg"
+                }
+              ]
+            },
+            "url": {
+              "raw": "localhost:3000/user/upload-profile-picture",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "user",
+                "upload-profile-picture"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "upload cover pic",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OWI5NmVkNWNmYjFhZTIxNDY5MzcyYmEiLCJyb2xlIjowLCJqdGkiOiJhNDk4ZGM3MTFkM2MzZTFkZDQ4YSIsImlhdCI6MTc3MzgzMDk4NCwiZXhwIjoxNzczODQyOTg0fQ.pX9bB-lCwoWQ5xmDiYYocQPOqtt1OqoNhEUhZ3_wdAM",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "cover",
+                  "type": "file",
+                  "uuid": "7fb927f8-0c52-4350-a229-fc57b48d6fd8",
+                  "src": [
+                    "/Users/nagy_00/Desktop/IMG_8240.jpg",
+                    "/Users/nagy_00/Desktop/IMG_5649.jpeg"
+                  ]
+                }
+              ]
+            },
+            "url": {
+              "raw": "localhost:3000/user/upload-cover-picture",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "user",
+                "upload-cover-picture"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "auth",
+      "item": [
+        {
+          "name": "signup",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "userName",
+                  "value": "nagy",
+                  "type": "text"
+                },
+                {
+                  "key": "email",
+                  "value": "nagytab123@gmail.com",
+                  "type": "text"
+                },
+                {
+                  "key": "password",
+                  "value": "ka3bora@123AA",
+                  "type": "text"
+                },
+                {
+                  "key": "repassword",
+                  "value": "ka3bora@123AA",
+                  "type": "text"
+                },
+                {
+                  "key": "phoneNumber",
+                  "value": "01026077687",
+                  "type": "text"
+                },
+                {
+                  "key": "gender",
+                  "value": "0",
+                  "type": "text"
+                },
+                {
+                  "key": "role",
+                  "type": "text",
+                  "value": "0"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "ee3a4683-90a8-43c2-b098-05ce0f3718ef",
+                  "src": "/Users/nagy_00/Desktop/IMG_8240.jpg",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "localhost:3000/auth/signup",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "signup"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OWFkOTFhMDVlYTY3YjEwYjAzNzg5MWUiLCJyb2xlIjowLCJpYXQiOjE3NzI5ODQwNjAsImV4cCI6MTc3Mjk4NDEyMH0.v-nFXo44xLQwM-zyl_-o1hmsxeaU3rzPC5soSXfBqbE",
+                "type": "text",
+                "disabled": true
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\":\"nagytab123@gmail.com\",\n    \"password\":\"ka3bora@123AA\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/auth/login",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "refresh-token",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OWFkOTFhMDVlYTY3YjEwYjAzNzg5MWUiLCJyb2xlIjowLCJpYXQiOjE3NzI5ODQwODIsImV4cCI6MTgwNDU0MTY4Mn0._U8E-AQjY0H35sBgBDD4KVA-VKaaLq_nfFZpwrQhCps",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "localhost:3000/auth/refresh-token",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "refresh-token"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "verify-account",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OWI1NjBhNWI1YWEzMGUyZDc4NTg1YTAiLCJyb2xlIjowLCJpYXQiOjE3NzM0OTQ0NDQsImV4cCI6MTc3MzUwNjQ0NH0.11bGP_MpAdw3kaWdssRMuYNH4bhf22AcCHp1D4NK_ys",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\":\"nagytab123@gmail.com\",\n    \"otp\":\"564524\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/auth/verify-account",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "verify-account"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "send-otp",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\":\"nagytab123@gmail.com\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/auth/send-otp",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "send-otp"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "logout-from-all-devices",
+          "request": {
+            "method": "PATCH",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OWI3ZjQxYTRlYjkzODZiMjAzY2I2MGYiLCJyb2xlIjowLCJpYXQiOjE3NzM2NjU4NjgsImV4cCI6MTc3MzY3Nzg2OH0.Kggpm6Aq3hIQgC1h3-eUauGvwEFWBE1LmW3EaKaHXL0",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\":\"nagytab123@gmail.com\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "localhost:3000/auth/logout-from-all-devices",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "logout-from-all-devices"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "logout",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OWI5NmVkNWNmYjFhZTIxNDY5MzcyYmEiLCJyb2xlIjowLCJqdGkiOiI4MDdmYmQzNmI2NDc1NTdlYTM1MyIsImlhdCI6MTc3Mzc2MDkwMSwiZXhwIjoxNzczNzcyOTAxfQ.HA_V07VDsqHQWR6Iluc75wk95ySer00-eM8Hd3TCiJM",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"email\":\"nagytab123@gmail.com\",\n    \"password\":\"ka3bora@123AA\"\n}"
+            },
+            "url": {
+              "raw": "localhost:3000/auth/logout",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "auth",
+                "logout"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
